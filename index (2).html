@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aakash | Portfolio</title>
+<meta name="description" content="Aakash ka portfolio: projects, skills aur contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f1ec; --ink:#1d2433; --muted:#5d6678; --line:#d8d4ca;
+    --accent:#2f5bea; --panel:#ffffff;
+    --head:"Fraunces",Georgia,serif; --body:"Karla",system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#12151d; --ink:#eceae4; --muted:#9aa3b5; --line:#2a3040; --accent:#8aa4ff; --panel:#1a1f2b}
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font:17px/1.65 var(--body)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  header b{font-family:var(--head);font-size:1.2rem}
+  nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-weight:500}
+  nav a:hover{color:var(--accent)}
+  .hero{padding:90px 0 80px;border-bottom:1px solid var(--line)}
+  .hero h1{font-family:var(--head);font-weight:800;font-size:clamp(2.6rem,8vw,5.6rem);line-height:1.02;letter-spacing:-.02em;max-width:12ch}
+  .hero p{max-width:52ch;margin:28px 0 34px;color:var(--muted);font-size:1.2rem}
+  .btn{display:inline-block;padding:13px 26px;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;margin-right:12px}
+  .btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+  @media (prefers-color-scheme:dark){.btn{color:#12151d}}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:var(--head);font-size:2rem;margin-bottom:28px}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .about p{color:var(--muted)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+  .skills li{padding:7px 16px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-weight:500}
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+  .card h3{font-family:var(--head);font-size:1.3rem;margin-bottom:8px}
+  .card p{color:var(--muted);flex:1;margin-bottom:16px}
+  .card small{color:var(--muted);display:block;margin-bottom:14px}
+  .card a{font-weight:700;color:var(--accent)}
+  .contact p{color:var(--muted);max-width:50ch;margin-bottom:24px}
+  footer{padding:30px 0;color:var(--muted);font-size:.95rem}
+  @media (max-width:700px){.about{grid-template-columns:1fr}nav a{margin-left:14px}.hero{padding:60px 0}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <b>Aakash</b>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Main Aakash, web developer hoon.</h1>
+      <p>Main simple, tez aur kaam aane wali websites banata hoon. Yahan meri skills aur projects dekho.</p>
+      <a class="btn" href="#projects">Projects dekho</a>
+      <a class="btn alt" href="#contact">Contact karo</a>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about">
+        <p>Main [Shehar], India se hoon. Mujhe web design aur development pasand hai, aur main roz kuch naya seekhne ki koshish karta hoon. Apne baare me 2-3 line yahan likho: padhai, experience, aur aap kis tarah ka kaam karna chahte ho.</p>
+        <ul class="skills">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Git &amp; GitHub</li><li>Responsive design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>Project ka naam 1</h3>
+          <small>HTML, CSS, JavaScript</small>
+          <p>Is project ne kya problem solve ki, aur aapne kya banaya, ye 1-2 line me likho.</p>
+          <a href="https://github.com/username/project1">GitHub pe dekho</a>
+        </article>
+        <article class="card">
+          <h3>Project ka naam 2</h3>
+          <small>React</small>
+          <p>Yahan doosre project ki detail likho. Live link ho to wo bhi lagao.</p>
+          <a href="https://github.com/username/project2">GitHub pe dekho</a>
+        </article>
+        <article class="card">
+          <h3>Project ka naam 3</h3>
+          <small>Python</small>
+          <p>Teesra project ya koi practice work, jo aapki skills dikhaye.</p>
+          <a href="https://github.com/username/project3">GitHub pe dekho</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Kaam ke liye ya bas baat karne ke liye, mujhe email karo ya LinkedIn pe message karo.</p>
+      <a class="btn" href="mailto:aakashku478@gmail.com">aakashku478@gmail.com</a>
+      <a class="btn alt" href="tel:+919773924728">9773924728</a>
+      <a class="btn alt" href="https://github.com/username">GitHub</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/aakash-b8b01b299">LinkedIn</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Aakash</footer>
+</div>
+</body>
+</html>
